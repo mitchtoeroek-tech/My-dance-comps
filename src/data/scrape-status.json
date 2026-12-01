@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2026-11-30T02:06:21.391Z",
-  "lastFetchedAt": "2026-11-30T02:06:21.391Z",
+  "lastRunAt": "2026-12-01T09:29:36.974Z",
+  "lastFetchedAt": "2026-12-01T09:29:36.974Z",
   "timezone": "Australia/Adelaide",
-  "added": 0,
-  "updated": 9,
+  "added": 9,
+  "updated": 7,
   "kept": 84,
   "sources": [
     "✓ South Australian State Dance Sport (SASDS): 0 event(s) scraped; 1 seed event(s) retained",
@@ -15,17 +15,17 @@
     "✓ Dance Hub Australia — Victoria: 2 event(s)",
     "✓ Follow Your Dreams: 0 event(s) scraped; 1 seed event(s) retained",
     "✓ Carnival Dance Challenge: 0 event(s) scraped; 3 seed event(s) retained",
-    "✗ dancetrain magazine — Competitions & Events: fetch failed (4 seed event(s) retained)",
+    "✓ dancetrain magazine — Competitions & Events: 25 event(s)",
     "✗ Full Out: 404 Not Found for https://fullout.com.au/enter/ (12 seed event(s) retained)",
-    "✓ Get the Beat: 5 event(s) (lastFetchedAt 2026-11-30T02:06:16.458Z)",
+    "✓ Get the Beat: 3 event(s) (lastFetchedAt 2026-12-01T09:29:35.120Z)",
     "✓ Raise the Barre: 0 event(s) scraped; 4 seed event(s) retained",
-    "✓ Supreme Dance Experience: 2 event(s) (lastFetchedAt 2026-11-30T02:06:16.689Z)",
+    "✓ Supreme Dance Experience: 2 event(s) (lastFetchedAt 2026-12-01T09:29:33.044Z)",
     "✓ CanDance Australia: 0 event(s) scraped; 1 seed event(s) retained",
     "✗ Pendulum Dance Competitions: 403 Forbidden for https://www.pendulumdancecomps.com.au/",
-    "✓ Showcase: 1 event(s) (lastFetchedAt 2026-11-30T02:06:17.201Z)",
-    "✓ DanceLife Unite: 10 event(s) (lastFetchedAt 2026-11-30T02:06:21.386Z)",
-    "✓ Talent Tribe: 1 event(s) (lastFetchedAt 2026-11-30T02:06:16.753Z)",
-    "✓ Jump Dance Challenge: 1 event(s) (lastFetchedAt 2026-11-30T02:06:17.074Z)",
+    "✓ Showcase: 1 event(s) (lastFetchedAt 2026-12-01T09:29:34.391Z)",
+    "✓ DanceLife Unite: 10 event(s) (lastFetchedAt 2026-12-01T09:29:35.395Z)",
+    "✓ Talent Tribe: 1 event(s) (lastFetchedAt 2026-12-01T09:29:33.984Z)",
+    "✓ Jump Dance Challenge: 1 event(s) (lastFetchedAt 2026-12-01T09:29:35.278Z)",
     "✓ Time to Shine: 0 event(s) scraped; 4 seed event(s) retained"
   ]
 }
