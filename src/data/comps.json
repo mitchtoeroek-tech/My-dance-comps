@@ -2246,7 +2246,7 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-13",
     "sourceId": "jump",
-    "lastFetchedAt": "2026-12-17T01:31:07.401Z"
+    "lastFetchedAt": "2026-12-17T23:46:14.689Z"
   },
   {
     "id": "full-out-state-finals-2026",
@@ -2316,7 +2316,7 @@
     "startDate": "2027-01-02",
     "endDate": "2027-01-04",
     "sourceId": "dancelife",
-    "lastFetchedAt": "2026-12-17T01:31:06.394Z"
+    "lastFetchedAt": "2026-12-17T23:46:14.529Z"
   },
   {
     "id": "evolution-nationals-2027",
@@ -2381,7 +2381,7 @@
     "startDate": "2027-01-11",
     "endDate": "2027-01-18",
     "sourceId": "showcase",
-    "lastFetchedAt": "2026-12-17T01:31:05.838Z"
+    "lastFetchedAt": "2026-12-17T23:46:14.918Z"
   },
   {
     "kind": "competition",
@@ -2451,7 +2451,7 @@
     "startDate": "2027-02-05",
     "endDate": "2027-02-05",
     "sourceId": "gtb",
-    "lastFetchedAt": "2026-12-17T01:31:04.581Z"
+    "lastFetchedAt": "2026-12-17T23:46:14.109Z"
   },
   {
     "kind": "competition",
@@ -2626,7 +2626,7 @@
     "startDate": "2027-03-12",
     "endDate": "2027-03-12",
     "sourceId": "gtb",
-    "lastFetchedAt": "2026-12-17T01:31:04.581Z"
+    "lastFetchedAt": "2026-12-17T23:46:14.109Z"
   },
   {
     "kind": "competition",
@@ -2694,7 +2694,7 @@
     "startDate": "2027-04-13",
     "endDate": "2027-04-18",
     "sourceId": "talent-tribe",
-    "lastFetchedAt": "2026-12-17T01:31:04.916Z"
+    "lastFetchedAt": "2026-12-17T23:46:13.546Z"
   },
   {
     "kind": "competition",
@@ -2879,7 +2879,7 @@
     "startDate": "2027-09-24",
     "endDate": "2027-10-01",
     "sourceId": "gtb",
-    "lastFetchedAt": "2026-12-17T01:31:04.581Z"
+    "lastFetchedAt": "2026-12-17T23:46:14.109Z"
   },
   {
     "kind": "competition",
