@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-24T00:38:32.181Z",
-  "lastFetchedAt": "2026-12-24T00:38:32.181Z",
+  "lastRunAt": "2026-12-25T00:31:50.191Z",
+  "lastFetchedAt": "2026-12-25T00:31:50.191Z",
   "timezone": "Australia/Adelaide",
   "added": 0,
   "updated": 7,
@@ -15,17 +15,17 @@
     "✓ Dance Hub Australia — Victoria: 2 event(s)",
     "✓ Follow Your Dreams: 0 event(s) scraped; 1 seed event(s) retained",
     "✓ Carnival Dance Challenge: 0 event(s) scraped; 3 seed event(s) retained",
-    "✓ dancetrain magazine — Competitions & Events: 25 event(s)",
+    "✗ dancetrain magazine — Competitions & Events: fetch failed (4 seed event(s) retained)",
     "✗ Full Out: 404 Not Found for https://fullout.com.au/enter/ (12 seed event(s) retained)",
-    "✓ Get the Beat: 3 event(s) (lastFetchedAt 2026-12-24T00:38:26.812Z)",
+    "✓ Get the Beat: 3 event(s) (lastFetchedAt 2026-12-25T00:31:47.486Z)",
     "✓ Raise the Barre: 0 event(s) scraped; 4 seed event(s) retained",
-    "✓ Supreme Dance Experience: 2 event(s) (lastFetchedAt 2026-12-24T00:38:28.014Z)",
+    "✓ Supreme Dance Experience: 2 event(s) (lastFetchedAt 2026-12-25T00:31:47.735Z)",
     "✓ CanDance Australia: 0 event(s) scraped; 1 seed event(s) retained",
     "✗ Pendulum Dance Competitions: 403 Forbidden for https://www.pendulumdancecomps.com.au/",
-    "✓ Showcase: 1 event(s) (lastFetchedAt 2026-12-24T00:38:27.871Z)",
-    "✓ DanceLife Unite: 10 event(s) (lastFetchedAt 2026-12-24T00:38:32.176Z)",
-    "✓ Talent Tribe: 1 event(s) (lastFetchedAt 2026-12-24T00:38:27.374Z)",
-    "✓ Jump Dance Challenge: 1 event(s) (lastFetchedAt 2026-12-24T00:38:27.562Z)",
+    "✓ Showcase: 1 event(s) (lastFetchedAt 2026-12-25T00:31:48.063Z)",
+    "✓ DanceLife Unite: 10 event(s) (lastFetchedAt 2026-12-25T00:31:49.230Z)",
+    "✓ Talent Tribe: 1 event(s) (lastFetchedAt 2026-12-25T00:31:47.950Z)",
+    "✓ Jump Dance Challenge: 1 event(s) (lastFetchedAt 2026-12-25T00:31:50.025Z)",
     "✓ Time to Shine: 0 event(s) scraped; 4 seed event(s) retained"
   ]
 }
