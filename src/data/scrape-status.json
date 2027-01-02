@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2027-01-01T01:31:10.989Z",
-  "lastFetchedAt": "2027-01-01T01:31:10.989Z",
+  "lastRunAt": "2027-01-02T01:26:58.485Z",
+  "lastFetchedAt": "2027-01-02T01:26:58.485Z",
   "timezone": "Australia/Adelaide",
   "added": 0,
-  "updated": 4,
+  "updated": 5,
   "kept": 93,
   "sources": [
     "✓ South Australian State Dance Sport (SASDS): 0 event(s) scraped; 1 seed event(s) retained",
@@ -15,17 +15,17 @@
     "✓ Dance Hub Australia — Victoria: 2 event(s)",
     "✓ Follow Your Dreams: 0 event(s) scraped; 1 seed event(s) retained",
     "✓ Carnival Dance Challenge: 0 event(s) scraped; 3 seed event(s) retained",
-    "✓ dancetrain magazine — Competitions & Events: 25 event(s)",
+    "✗ dancetrain magazine — Competitions & Events: fetch failed (4 seed event(s) retained)",
     "✗ Full Out: 404 Not Found for https://fullout.com.au/enter/ (12 seed event(s) retained)",
-    "✓ Get the Beat: 2 event(s) (lastFetchedAt 2027-01-01T01:31:08.439Z)",
+    "✓ Get the Beat: 2 event(s) (lastFetchedAt 2027-01-02T01:26:55.626Z)",
     "✓ Raise the Barre: 0 event(s) scraped; 4 seed event(s) retained",
-    "✓ Supreme Dance Experience: 2 event(s) (lastFetchedAt 2027-01-01T01:31:08.104Z)",
+    "✓ Supreme Dance Experience: 2 event(s) (lastFetchedAt 2027-01-02T01:26:55.778Z)",
     "✓ CanDance Australia: 0 event(s) scraped; 1 seed event(s) retained",
     "✗ Pendulum Dance Competitions: 403 Forbidden for https://www.pendulumdancecomps.com.au/",
-    "✗ Showcase: fetch failed (1 seed event(s) retained)",
-    "✓ DanceLife Unite: 10 event(s) (lastFetchedAt 2027-01-01T01:31:09.755Z)",
-    "✓ Talent Tribe: 1 event(s) (lastFetchedAt 2027-01-01T01:31:08.595Z)",
-    "✓ Jump Dance Challenge: 1 event(s) (lastFetchedAt 2027-01-01T01:31:08.983Z)",
+    "✓ Showcase: 1 event(s) (lastFetchedAt 2027-01-02T01:26:56.347Z)",
+    "✓ DanceLife Unite: 10 event(s) (lastFetchedAt 2027-01-02T01:26:58.341Z)",
+    "✓ Talent Tribe: 1 event(s) (lastFetchedAt 2027-01-02T01:26:55.878Z)",
+    "✓ Jump Dance Challenge: 1 event(s) (lastFetchedAt 2027-01-02T01:26:56.170Z)",
     "✓ Time to Shine: 0 event(s) scraped; 4 seed event(s) retained"
   ]
 }
